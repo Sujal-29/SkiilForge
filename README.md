@@ -53,7 +53,7 @@ SkillForge is a comprehensive skill development and social learning platform tha
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/SaqibMehdi123/SkillForge.git
+   git clone https://github.com/Sujal-29/SkillForge.git
    cd SkillForge
    ```
 
@@ -141,8 +141,3 @@ The API includes the following main endpoints:
 
 This project is licensed under the MIT License.
 
-## Contact
-
-Saqib Mehdi - [GitHub](https://github.com/SaqibMehdi123)
-
-Project Link: https://github.com/SaqibMehdi123/SkillForge 
